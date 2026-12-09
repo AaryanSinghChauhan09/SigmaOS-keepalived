@@ -1,5 +1,7 @@
 //! SigmaOS-keepalived — backend-dispatch library.
 #![forbid(unsafe_code)]
+pub mod keepalived;
+
 use std::ffi::OsString;
 use std::path::PathBuf;
 use std::process::{Command, ExitStatus};
