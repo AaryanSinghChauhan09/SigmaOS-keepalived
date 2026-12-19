@@ -1,6 +1,6 @@
 ---
 name: sigmaos-keepalived-maintenance
-description: Maintain SigmaOS-keepalived (system): Keepalived
+description: "Maintain SigmaOS-keepalived (system): Keepalived"
 ---
 
 # SigmaOS-keepalived Maintenance & Parity Skill
