@@ -3,7 +3,7 @@ name = "SigmaOS-keepalived"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "SigmaOS-keepalived — Cloud component for SigmaOS."
+description = "keepalived-style VRRP + health-checked high availability for SigmaOS services"
 upstream = []
 
 [contract]

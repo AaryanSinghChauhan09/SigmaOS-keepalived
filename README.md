@@ -1,6 +1,6 @@
 # SigmaOS-keepalived
 
-- **Description:** SigmaOS-keepalived — Cloud component for SigmaOS.
+- **Description:** keepalived-style VRRP + health-checked high availability for SigmaOS services
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 3 source file(s), ~559 non-empty LOC
 - **Tests:** `tests/` present
