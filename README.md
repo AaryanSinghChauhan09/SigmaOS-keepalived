@@ -1,6 +1,6 @@
 # SigmaOS-keepalived
 
-- **Description:** Keepalived
+- **Description:** SigmaOS-keepalived — Cloud component for SigmaOS.
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 3 source file(s), ~559 non-empty LOC
 - **Tests:** `tests/` present
