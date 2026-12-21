@@ -7,7 +7,7 @@ description = "keepalived-style VRRP + health-checked high availability for Sigm
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-keepalived"]
 depends_on = []
 
 [maturity]
