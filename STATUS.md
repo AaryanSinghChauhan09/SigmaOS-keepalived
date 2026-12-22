@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Keepalived
+- **Description:** keepalived-style VRRP + health-checked high availability for SigmaOS services
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-keepalived` · Version `0.1.0` · Kind `cloud` · Category `Cloud`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
