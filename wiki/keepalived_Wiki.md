@@ -4,7 +4,7 @@ Keepalived
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-keepalived`
 - **Maturity:** Implemented
 - **Language:** rust
 
