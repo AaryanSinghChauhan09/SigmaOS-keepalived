@@ -4,6 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "keepalived-style VRRP + health-checked high availability for SigmaOS services"
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
