@@ -1,6 +1,7 @@
 ## SigmaOS-keepalived
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-keepalived — Development Plan
 - [keepalived_Wiki](keepalived_Wiki.md) — SigmaOS-keepalived Component Wiki
 
 ## Fleet
